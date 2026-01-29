@@ -1,0 +1,135 @@
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, 'Lucida Sans', 'Lucida Sans Regular', Verdana, sans-serif;
+    line-height: 1.6;
+    background-color: #f4f4f4;
+}
+
+h2{
+    font-family: 'Nunito';
+}
+
+header {
+    padding: 2rem;
+    background-color: #457B9D;
+    color: white;
+    text-align: center;
+}
+
+/* Flexbox pada Navigation */
+nav {
+    background-color:  #457B9D;
+    position: sticky;
+    top: 0;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+}
+
+nav a {
+    display: block;
+    color: white;
+    padding: 1rem;
+    text-decoration: none;
+}
+
+nav a:hover {
+    background-color: #2d2870;
+}
+
+.profile-link {
+    font-weight: bold;
+    color: #ceceee;
+}
+
+/* Flexbox pada Layout Utama */
+main {
+    display: flex; /* Mengaktifkan Flexbox */
+    flex-direction: row;
+    max-width: 1200px;
+    margin: 20px auto;
+    gap: 20px;
+    padding: 0 20px;
+}
+
+main {
+    display: flex; /* Mengaktifkan mode kolom */
+    gap: 20px;     /* Jarak antara konten utama dan aside */
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+#content {
+    flex: 3; /* Konten utama lebih lebar */
+}
+
+aside {
+    flex: 1; /* Aside lebih sempit */
+}
+
+.profile-image {
+    width: 100%;       
+    border-radius: 50%; 
+    margin-bottom: 15px;
+    border: 3px solid #9ba7eb;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+}
+
+/* Responsif: Jika dibuka di HP, aside pindah ke bawah */
+@media (max-width: 768px) {
+    main {
+        flex-direction: column;
+    }
+}
+#content {
+    flex: 3; /* Area konten lebih lebar */
+}
+
+aside {
+    flex: 1; /* Area profile lebih sempit */
+}
+
+.card {
+    background: #ceceee;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2);
+}
+
+.featured-image {
+    width: 100%;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+footer {
+    padding: 20px;
+    color: white;
+    background-color: #457B9D;
+    text-align: center;
+    margin-top: 20px;
+}
+
+/* Responsive Layout */
+@media screen and (max-width: 768px) {
+    main {
+        flex-direction: column; 
+    }
+}
